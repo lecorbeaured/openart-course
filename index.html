@@ -1,0 +1,1649 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenArt for Sales & Marketing — Full Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0f;
+  --bg2: #111118;
+  --bg3: #18181f;
+  --bg4: #1e1e28;
+  --border: rgba(255,255,255,0.07);
+  --border2: rgba(255,255,255,0.13);
+  --text: #f0f0f8;
+  --muted: #8888a0;
+  --dim: #55556a;
+  --accent: #7c6cfa;
+  --accent2: #a78bfa;
+  --gold: #f5c842;
+  --gold2: #fde68a;
+  --teal: #2dd4bf;
+  --coral: #f87171;
+  --green: #4ade80;
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --radius: 10px;
+  --radius-lg: 16px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+/* ── TOP NAV ── */
+.site-nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(10,10,15,0.95);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--border);
+}
+.nav-row1 {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 20px;
+  height: 44px;
+  border-bottom: 1px solid var(--border);
+}
+.nav-brand {
+  font-family: var(--font-head);
+  font-size: 13px; font-weight: 700;
+  color: var(--accent2);
+  white-space: nowrap;
+  letter-spacing: 0.03em;
+  flex-shrink: 0;
+}
+.nav-groups {
+  display: flex; align-items: center; gap: 4px;
+}
+.nav-group-btn {
+  display: flex; align-items: center; gap: 7px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-family: var(--font-body); font-size: 12px; font-weight: 500;
+  color: var(--muted);
+  cursor: pointer; border: none; background: transparent;
+  white-space: nowrap; transition: all 0.15s;
+}
+.nav-group-btn:hover { color: var(--text); background: var(--bg3); }
+.nav-group-btn.active { color: var(--text); background: var(--bg3); }
+.nav-group-btn.active .nav-group-dot { background: var(--accent); }
+.nav-group-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--dim); transition: background 0.2s; flex-shrink: 0;
+}
+.nav-prog-pill {
+  font-size: 10px; font-weight: 600;
+  padding: 1px 6px; border-radius: 99px;
+  background: var(--bg4); color: var(--dim);
+  border: 1px solid var(--border2);
+  transition: all 0.2s;
+}
+.nav-group-btn.active .nav-prog-pill { background: rgba(124,108,250,0.15); color: var(--accent2); border-color: rgba(124,108,250,0.3); }
+.nav-sep-v { width: 1px; height: 16px; background: var(--border2); margin: 0 2px; }
+.nav-home-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-family: var(--font-body); font-size: 12px;
+  color: var(--dim); cursor: pointer;
+  border: none; background: transparent; transition: all 0.15s;
+}
+.nav-home-btn:hover { color: var(--text); background: var(--bg3); }
+.nav-home-btn.active { color: var(--accent2); }
+
+.nav-row2 {
+  display: flex; align-items: center; gap: 2px;
+  padding: 6px 20px;
+  overflow-x: auto;
+}
+.nav-row2::-webkit-scrollbar { display: none; }
+.nav-tab {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-family: var(--font-body); font-size: 12px; font-weight: 400;
+  color: var(--dim); cursor: pointer;
+  border: none; background: transparent;
+  white-space: nowrap; transition: all 0.15s;
+  flex-shrink: 0;
+}
+.nav-tab:hover { color: var(--text); background: var(--bg3); }
+.nav-tab.active {
+  color: var(--text); background: var(--bg3); font-weight: 500;
+}
+.nav-tab.active-day { color: var(--accent2); background: rgba(124,108,250,0.1); }
+.nav-tab.active-angle { color: var(--gold); background: rgba(245,200,66,0.08); }
+.nav-tab-group { display: none; }
+.nav-tab-group.visible { display: contents; }
+.nav-row2-label {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--dim);
+  padding: 0 8px 0 4px; white-space: nowrap; flex-shrink: 0;
+}
+.nav-mini-sep { width: 1px; height: 14px; background: var(--border); margin: 0 6px; flex-shrink: 0; align-self: center; }
+
+/* ── HERO ── */
+.hero {
+  padding: 72px 24px 56px;
+  max-width: 860px;
+  margin: 0 auto;
+  text-align: center;
+}
+.hero-eyebrow {
+  font-family: var(--font-head);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+.hero h1 {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 18px;
+}
+.hero h1 span { color: var(--accent2); }
+.hero-sub {
+  font-size: 16px;
+  color: var(--muted);
+  max-width: 560px;
+  margin: 0 auto 32px;
+  line-height: 1.6;
+}
+.hero-pills {
+  display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+}
+.hero-pill {
+  padding: 5px 14px;
+  border-radius: 99px;
+  border: 1px solid var(--border2);
+  font-size: 12px;
+  color: var(--muted);
+  background: var(--bg2);
+}
+
+/* ── SECTION WRAPPER ── */
+.section { display: none; }
+.section.active { display: block; }
+.section-inner {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 24px 80px;
+}
+
+/* ── SECTION HEADER ── */
+.sec-header {
+  margin-bottom: 36px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+}
+.sec-meta {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 12px;
+}
+.sec-rank {
+  width: 32px; height: 32px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head); font-size: 13px; font-weight: 700;
+  flex-shrink: 0;
+}
+.rank-day { background: rgba(124,108,250,0.15); color: var(--accent2); border: 1px solid rgba(124,108,250,0.3); }
+.rank-1 { background: rgba(245,200,66,0.12); color: var(--gold); border: 1px solid rgba(245,200,66,0.3); }
+.rank-2 { background: rgba(124,108,250,0.12); color: var(--accent2); border: 1px solid rgba(124,108,250,0.3); }
+.rank-3 { background: rgba(45,212,191,0.12); color: var(--teal); border: 1px solid rgba(45,212,191,0.3); }
+.rank-lo { background: var(--bg3); color: var(--muted); border: 1px solid var(--border2); }
+.sec-label {
+  font-family: var(--font-head); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--dim);
+}
+.sec-title {
+  font-family: var(--font-head);
+  font-size: clamp(20px, 3vw, 28px);
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.2;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+.sec-sub {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 600px;
+  margin-bottom: 14px;
+}
+.why-strip {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.why-strip strong { color: var(--accent2); font-weight: 500; }
+
+/* ── PROGRESS ── */
+.progress-wrap {
+  display: flex; align-items: center; gap: 12px; margin-top: 14px;
+}
+.progress-track {
+  flex: 1; height: 3px;
+  background: var(--bg4);
+  border-radius: 99px;
+  overflow: hidden;
+}
+.progress-fill {
+  height: 3px; border-radius: 99px;
+  background: var(--accent);
+  transition: width 0.4s ease;
+  width: 0%;
+}
+.progress-label { font-size: 11px; color: var(--dim); white-space: nowrap; }
+
+/* ── STEPS ── */
+.steps { display: flex; flex-direction: column; gap: 8px; }
+.step-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 0.15s;
+}
+.step-card:hover { border-color: var(--border2); }
+.step-card.open { border-color: rgba(124,108,250,0.3); }
+.step-card.done { border-color: rgba(74,222,128,0.25); }
+
+.step-top {
+  display: flex; align-items: flex-start; gap: 14px;
+  padding: 16px 18px;
+  cursor: pointer;
+  user-select: none;
+}
+.step-num {
+  width: 26px; height: 26px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head); font-size: 12px; font-weight: 600;
+  flex-shrink: 0; margin-top: 1px;
+  border: 1px solid var(--border2);
+  color: var(--muted);
+  transition: all 0.2s;
+}
+.step-card.done .step-num {
+  background: rgba(74,222,128,0.12);
+  border-color: rgba(74,222,128,0.4);
+  color: var(--green);
+}
+.step-num .check { display: none; }
+.step-card.done .step-num .check { display: block; }
+.step-card.done .step-num .num { display: none; }
+
+.step-info { flex: 1; min-width: 0; }
+.step-title {
+  font-family: var(--font-head);
+  font-size: 14px; font-weight: 600;
+  color: var(--text); line-height: 1.4;
+}
+.step-preview { font-size: 12px; color: var(--dim); margin-top: 2px; }
+.step-chevron {
+  font-size: 16px; color: var(--dim); flex-shrink: 0; margin-top: 3px;
+  transition: transform 0.2s;
+}
+.step-card.open .step-chevron { transform: rotate(180deg); }
+
+.step-body {
+  display: none;
+  padding: 0 18px 18px 58px;
+  font-size: 13px; color: var(--muted); line-height: 1.75;
+}
+.step-card.open .step-body { display: block; }
+.step-body p { margin-bottom: 10px; }
+.step-body p:last-of-type { margin-bottom: 0; }
+.step-body strong { color: var(--text); font-weight: 500; }
+
+/* ── CLICKPATH ── */
+.click-path-wrap {
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin: 12px 0;
+}
+.click-label {
+  font-size: 10px; font-weight: 600; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--dim); margin-bottom: 8px;
+}
+.click-path {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 5px;
+}
+.crumb {
+  background: var(--bg4);
+  border: 1px solid var(--border2);
+  border-radius: 6px;
+  padding: 3px 9px;
+  font-size: 12px; font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+}
+.arrow { color: var(--dim); font-size: 12px; }
+
+/* ── PROMPT BLOCK ── */
+.prompt {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-left: 2px solid var(--accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 10px 14px;
+  margin: 10px 0;
+  font-family: 'DM Mono', 'Fira Mono', 'Courier New', monospace;
+  font-size: 12px;
+  color: var(--text);
+  line-height: 1.65;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ── NOTE BOXES ── */
+.note {
+  border-left: 2px solid var(--border2);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 9px 13px;
+  margin: 10px 0;
+  font-size: 12.5px; color: var(--muted); line-height: 1.6;
+}
+.note.info { border-left-color: var(--accent); }
+.note.warn { border-left-color: var(--gold); }
+.note.good { border-left-color: var(--teal); }
+.note strong { font-weight: 500; color: var(--text); }
+
+/* ── CHECKLIST ── */
+.checklist { list-style: none; margin: 8px 0; }
+.checklist li {
+  display: flex; gap: 10px; align-items: flex-start;
+  font-size: 13px; color: var(--muted);
+  margin-bottom: 6px; line-height: 1.55;
+}
+.checklist li::before {
+  content: '';
+  width: 5px; height: 5px; border-radius: 50%;
+  background: var(--accent);
+  margin-top: 8px; flex-shrink: 0;
+}
+
+/* ── TOOLS PILLS ── */
+.tools { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.tool {
+  padding: 3px 10px; border-radius: 99px;
+  font-size: 11px; background: var(--bg4);
+  border: 1px solid var(--border2); color: var(--muted);
+}
+
+/* ── REVENUE TAG ── */
+.rev {
+  font-size: 12px; font-weight: 500; color: var(--teal);
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: rgba(45,212,191,0.06);
+  border: 1px solid rgba(45,212,191,0.15);
+  border-radius: var(--radius);
+}
+
+/* ── DONE BUTTON ── */
+.done-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  margin-top: 14px;
+  padding: 7px 16px;
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 500;
+  color: var(--muted);
+  cursor: pointer;
+  background: transparent;
+  transition: all 0.15s;
+}
+.done-btn:hover { border-color: rgba(74,222,128,0.4); color: var(--green); }
+.step-card.done .done-btn { border-color: rgba(74,222,128,0.4); color: var(--green); }
+
+/* ── DAY NAV ── */
+.day-nav {
+  display: flex; gap: 10px; margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+.day-nav button {
+  padding: 9px 20px; border-radius: var(--radius);
+  font-family: var(--font-body); font-size: 13px; font-weight: 500;
+  cursor: pointer; border: 1px solid var(--border2);
+  background: transparent; color: var(--muted);
+  transition: all 0.15s;
+}
+.day-nav button:hover { border-color: var(--border2); color: var(--text); background: var(--bg3); }
+.day-nav button.fwd {
+  background: var(--accent); border-color: var(--accent);
+  color: #fff;
+}
+.day-nav button.fwd:hover { background: var(--accent2); border-color: var(--accent2); }
+
+/* ── OVERVIEW GRID (home screen) ── */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 32px;
+}
+.overview-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.overview-card:hover { border-color: var(--border2); background: var(--bg3); transform: translateY(-1px); }
+.ov-top { display: flex; align-items: center; gap: 10px; }
+.ov-num {
+  width: 28px; height: 28px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head); font-size: 12px; font-weight: 700;
+  flex-shrink: 0;
+}
+.ov-title { font-family: var(--font-head); font-size: 14px; font-weight: 600; color: var(--text); }
+.ov-sub { font-size: 12px; color: var(--dim); line-height: 1.5; }
+.ov-badge {
+  display: inline-block; padding: 2px 8px;
+  border-radius: 99px; font-size: 10px; font-weight: 600;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+.badge-day { background: rgba(124,108,250,0.12); color: var(--accent2); border: 1px solid rgba(124,108,250,0.25); }
+.badge-gold { background: rgba(245,200,66,0.1); color: var(--gold); border: 1px solid rgba(245,200,66,0.25); }
+.badge-teal { background: rgba(45,212,191,0.1); color: var(--teal); border: 1px solid rgba(45,212,191,0.25); }
+.badge-muted { background: var(--bg4); color: var(--dim); border: 1px solid var(--border2); }
+.badge-red { background: rgba(248,113,113,0.1); color: var(--coral); border: 1px solid rgba(248,113,113,0.25); }
+
+/* ── HOME SECTION ── */
+.home-split {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+  margin-top: 0;
+}
+@media (max-width: 640px) {
+  .home-split { grid-template-columns: 1fr; }
+}
+.col-head {
+  font-family: var(--font-head); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--dim); margin-bottom: 12px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--bg4); border-radius: 3px; }
+
+/* ── ANIMATIONS ── */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.section.active .section-inner { animation: fadeIn 0.2s ease; }
+
+/* ── FOOTER ── */
+.footer {
+  text-align: center; padding: 32px 24px;
+  border-top: 1px solid var(--border);
+  font-size: 12px; color: var(--dim);
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <!-- Row 1: Brand + group switcher -->
+  <div class="nav-row1">
+    <div class="nav-brand">OpenArt for Sales &amp; Marketing</div>
+    <div class="nav-groups">
+      <button class="nav-home-btn active" id="nbtn-home" onclick="goSection('home')" title="Overview">⌂</button>
+      <div class="nav-sep-v"></div>
+      <button class="nav-group-btn active" id="ngrp-days" onclick="switchGroup('days')">
+        <span class="nav-group-dot"></span>
+        5-Day Course
+        <span class="nav-prog-pill" id="gpill-days">0/27</span>
+      </button>
+      <button class="nav-group-btn" id="ngrp-angles" onclick="switchGroup('angles')">
+        <span class="nav-group-dot"></span>
+        9 Angles
+        <span class="nav-prog-pill" id="gpill-angles">0/37</span>
+      </button>
+    </div>
+  </div>
+  <!-- Row 2: Contextual tabs for active group -->
+  <div class="nav-row2" id="nav-row2">
+    <div class="nav-tab-group visible" id="ntg-days">
+      <span class="nav-row2-label">Course</span>
+      <button class="nav-tab" id="ntab-d1" onclick="goSection('d1')">Day 1 — First image</button>
+      <button class="nav-tab" id="ntab-d2" onclick="goSection('d2')">Day 2 — Explore</button>
+      <button class="nav-tab" id="ntab-d3" onclick="goSection('d3')">Day 3 — Canvas</button>
+      <button class="nav-tab" id="ntab-d4" onclick="goSection('d4')">Day 4 — Train model</button>
+      <button class="nav-tab" id="ntab-d5" onclick="goSection('d5')">Day 5 — Automate</button>
+    </div>
+    <div class="nav-tab-group" id="ntg-angles">
+      <span class="nav-row2-label">Angles</span>
+      <button class="nav-tab" id="ntab-a1" onclick="goSection('a1')">#1 AI Twin</button>
+      <div class="nav-mini-sep"></div>
+      <button class="nav-tab" id="ntab-a2" onclick="goSection('a2')">#2 Pinterest</button>
+      <button class="nav-tab" id="ntab-a3" onclick="goSection('a3')">#3 Agency</button>
+      <div class="nav-mini-sep"></div>
+      <button class="nav-tab" id="ntab-a4" onclick="goSection('a4')">#4 Ad Creatives</button>
+      <button class="nav-tab" id="ntab-a5" onclick="goSection('a5')">#5 Newsletter</button>
+      <button class="nav-tab" id="ntab-a6" onclick="goSection('a6')">#6 Ebook Covers</button>
+      <div class="nav-mini-sep"></div>
+      <button class="nav-tab" id="ntab-a7" onclick="goSection('a7')">#7 AI Video</button>
+      <button class="nav-tab" id="ntab-a8" onclick="goSection('a8')">#8 SEO Images</button>
+      <button class="nav-tab" id="ntab-a9" onclick="goSection('a9')">#9 3D Product</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════ HOME ═══════════════════════════ -->
+<section class="section active" id="sec-home">
+<div class="section-inner">
+  <div class="hero">
+    <div class="hero-eyebrow">Complete Curriculum</div>
+    <h1>OpenArt for <span>Sales &amp; Marketing</span></h1>
+    <p class="hero-sub">5-day beginner course with click-by-click instructions, plus 9 monetization angles ranked by priority. Every step tells you exactly where to go and what to click.</p>
+    <div class="hero-pills">
+      <span class="hero-pill">14 modules</span>
+      <span class="hero-pill">80+ step-by-step lessons</span>
+      <span class="hero-pill">No experience needed</span>
+      <span class="hero-pill">Prompt templates included</span>
+    </div>
+  </div>
+
+  <div class="home-split">
+    <div>
+      <div class="col-head">5-Day Foundation Course</div>
+      <div class="overview-grid" style="grid-template-columns:1fr; margin-top:0;">
+        <div class="overview-card" onclick="goSection('d1')">
+          <div class="ov-top"><div class="ov-num rank-day" style="background:rgba(124,108,250,0.15);color:var(--accent2);border:1px solid rgba(124,108,250,0.3)">1</div><div class="ov-title">Account setup &amp; first image</div></div>
+          <div class="ov-sub">Sign up, choose a model, write your first prompt, fix bad outputs with negative prompts.</div>
+          <span class="ov-badge badge-day">Day 1 · 6 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('d2')">
+          <div class="ov-top"><div class="ov-num rank-day">2</div><div class="ov-title">Explore &amp; find winning prompts</div></div>
+          <div class="ov-sub">Mine community prompts, remix for your product, batch generate, download.</div>
+          <span class="ov-badge badge-day">Day 2 · 5 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('d3')">
+          <div class="ov-top"><div class="ov-num rank-day">3</div><div class="ov-title">Canvas — edit, inpaint, outpaint</div></div>
+          <div class="ov-sub">Remove backgrounds, swap objects, extend images to any format, create ad variations.</div>
+          <span class="ov-badge badge-day">Day 3 · 5 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('d4')">
+          <div class="ov-top"><div class="ov-num rank-day">4</div><div class="ov-title">Train a custom product model</div></div>
+          <div class="ov-sub">Prepare training photos, set trigger word, launch training, generate your product anywhere.</div>
+          <span class="ov-badge badge-day">Day 4 · 5 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('d5')">
+          <div class="ov-top"><div class="ov-num rank-day">5</div><div class="ov-title">Workflows, automation &amp; API</div></div>
+          <div class="ov-sub">Build pipelines, connect OpenArt API to Railway, automate 30-day content calendars.</div>
+          <span class="ov-badge badge-day">Day 5 · 6 steps</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="col-head">9 Monetization Angles — by Priority</div>
+      <div class="overview-grid" style="grid-template-columns:1fr; margin-top:0;">
+        <div class="overview-card" onclick="goSection('a1')">
+          <div class="ov-top"><div class="ov-num rank-1">#1</div><div class="ov-title">AI twin — your digital clone</div></div>
+          <div class="ov-sub">Train AI on your face. Generate yourself anywhere. Extend to talking video with HeyGen.</div>
+          <span class="ov-badge badge-gold">Highest impact · 6 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a2')">
+          <div class="ov-top"><div class="ov-num rank-2">#2</div><div class="ov-title">Pinterest affiliate machine</div></div>
+          <div class="ov-sub">100+ pins/week with zero photography. Every pin drives affiliate traffic.</div>
+          <span class="ov-badge badge-teal">Revenue · 5 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a3')">
+          <div class="ov-top"><div class="ov-num rank-3">#3</div><div class="ov-title">EBSS agency service offering</div></div>
+          <div class="ov-sub">Package everything as a $890–$3,500/mo retainer for local Las Vegas businesses.</div>
+          <span class="ov-badge badge-teal">Revenue · 5 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a4')">
+          <div class="ov-top"><div class="ov-num rank-lo">#4</div><div class="ov-title">Paid ad creative factory</div></div>
+          <div class="ov-sub">20 Meta/TikTok ad creatives per campaign. A/B test at scale. Data picks the winner.</div>
+          <span class="ov-badge badge-muted">Growth · 4 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a5')">
+          <div class="ov-top"><div class="ov-num rank-lo">#5</div><div class="ov-title">Upgrade Letter visuals</div></div>
+          <div class="ov-sub">Custom AI images for every Beehiiv edition. Higher CTR on every affiliate link.</div>
+          <span class="ov-badge badge-muted">Your brand · 4 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a6')">
+          <div class="ov-top"><div class="ov-num rank-lo">#6</div><div class="ov-title">Ebook &amp; digital product covers</div></div>
+          <div class="ov-sub">Generate unlimited cover concepts for Payhip and KDP. Split-test for conversion.</div>
+          <span class="ov-badge badge-muted">Revenue · 4 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a7')">
+          <div class="ov-top"><div class="ov-num rank-lo">#7</div><div class="ov-title">AI video from static images</div></div>
+          <div class="ov-sub">Animate OpenArt images into Reels and TikToks. 3–5x better CTR than static.</div>
+          <span class="ov-badge badge-muted">Multiplier · 4 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a8')">
+          <div class="ov-top"><div class="ov-num rank-lo">#8</div><div class="ov-title">SEO blog images at scale</div></div>
+          <div class="ov-sub">Custom hero images for every article on FocusFuel, CreatorPicks, PARSEUR 10X.</div>
+          <span class="ov-badge badge-muted">Quick win · 4 steps</span>
+        </div>
+        <div class="overview-card" onclick="goSection('a9')">
+          <div class="ov-top"><div class="ov-num rank-lo">#9</div><div class="ov-title">3D impossible product shots</div></div>
+          <div class="ov-sub">Products floating in light, submerged, glowing. $1,700 hero visual sessions.</div>
+          <span class="ov-badge badge-red">Advanced · 4 steps</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ DAY 1 ═══════════════════════════ -->
+<section class="section" id="sec-d1">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-day">1</div><div class="sec-label">Day 1 of 5</div></div>
+    <div class="sec-title">Create your account and make your first image</div>
+    <div class="sec-sub">You will go from zero to having your first marketing image in about 45 minutes. No experience needed.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-d1"></div></div><span class="progress-label" id="lbl-d1">0 of 6 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sd1-1">
+      <div class="step-top" onclick="toggleStep('sd1-1')">
+        <div class="step-num"><span class="num">1</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Go to OpenArt and create a free account</div><div class="step-preview">openart.ai — sign up takes 1 minute</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Open your browser and go to <strong>openart.ai</strong>. You will land on a page showing AI-generated images.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">openart.ai</span><span class="arrow">→</span><span class="crumb">Sign Up</span><span class="arrow">(top right corner)</span></div></div>
+        <p>Click <strong>Sign up</strong>. Choose "Continue with Google" — it is the fastest option. Allow the permissions it asks for.</p>
+        <p>After signing up you will be sent to a dashboard. You are now in. The free plan gives you enough credits to complete this entire 5-day course.</p>
+        <button class="done-btn" onclick="markDone('sd1-1','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd1-2">
+      <div class="step-top" onclick="toggleStep('sd1-2')">
+        <div class="step-num"><span class="num">2</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Find the Create page</div><div class="step-preview">Left sidebar → Create</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>On the left side of the screen you will see a vertical sidebar with icons and labels. Look for <strong>Create</strong>. Click it.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">Create</span></div></div>
+        <p>The Create page is split into two halves: a <strong>settings panel on the left</strong> and a <strong>results area on the right</strong>. You type your description on the left and your images appear on the right.</p>
+        <button class="done-btn" onclick="markDone('sd1-2','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd1-3">
+      <div class="step-top" onclick="toggleStep('sd1-3')">
+        <div class="step-num"><span class="num">3</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Choose your model — pick FLUX for your first image</div><div class="step-preview">Model dropdown → FLUX.1 Schnell</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Near the top of the left panel you will see a dropdown that shows the current model name. Click it to open the model list.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left panel</span><span class="arrow">→</span><span class="crumb">Model dropdown</span><span class="arrow">→</span><span class="crumb">FLUX.1 Schnell</span></div></div>
+        <p>Select <strong>FLUX.1 Schnell</strong>. It is fast, uses fewer credits, and produces photorealistic results — perfect for marketing images.</p>
+        <div class="note info"><strong>Note:</strong> The "Dev" version is slower but slightly sharper. Use Schnell while learning. Switch to Dev when you need final production images.</div>
+        <button class="done-btn" onclick="markDone('sd1-3','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd1-4">
+      <div class="step-top" onclick="toggleStep('sd1-4')">
+        <div class="step-num"><span class="num">4</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Set the image size for your platform</div><div class="step-preview">Aspect Ratio selector — pick before generating</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Below the model dropdown look for <strong>Aspect Ratio</strong> or <strong>Size</strong>. Set this before typing your prompt or the composition will be wrong.</p>
+        <div class="click-path-wrap"><div class="click-label">Platform sizes</div><div class="click-path"><span class="crumb">1:1</span><span class="arrow">Instagram feed</span><span class="crumb">4:5</span><span class="arrow">Instagram best</span><span class="crumb">2:3</span><span class="arrow">Pinterest ← start here</span><span class="crumb">9:16</span><span class="arrow">Stories/TikTok</span></div></div>
+        <p>For your first image, select <strong>2:3</strong> (tall rectangle). This works on Pinterest, Instagram, and most affiliate blog posts — the most versatile starting size.</p>
+        <button class="done-btn" onclick="markDone('sd1-4','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd1-5">
+      <div class="step-top" onclick="toggleStep('sd1-5')">
+        <div class="step-num"><span class="num">5</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Write your first prompt and generate</div><div class="step-preview">The large text box at the top — describe exactly what you want</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>At the top of the left panel is a large text box. Use this formula:</p>
+        <div class="prompt">[who/what] + [where/setting] + [mood] + [style] + [quality]</div>
+        <p>Copy and paste this example to try it:</p>
+        <div class="prompt">woman in her 30s holding a supplement bottle on a clean white kitchen counter, morning sunlight, calm and aspirational, editorial photography style, sharp focus, photorealistic, high detail</div>
+        <p>Then click the <strong>Generate</strong> button. Wait 10–20 seconds. Your image appears on the right.</p>
+        <div class="note warn"><strong>Bad output?</strong> Don't panic — step 6 fixes this with the negative prompt.</div>
+        <button class="done-btn" onclick="markDone('sd1-5','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd1-6">
+      <div class="step-top" onclick="toggleStep('sd1-6')">
+        <div class="step-num"><span class="num">6</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Use a negative prompt to fix bad outputs</div><div class="step-preview">Negative prompt box (may need to click "Advanced") — tell it what NOT to draw</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Below your main prompt box is a second box labeled <strong>Negative prompt</strong> (may be hidden under an "Advanced" toggle). Click to expand it, then paste:</p>
+        <div class="prompt">blurry, low quality, distorted face, extra fingers, deformed hands, watermark, text, logo, cartoon, ugly, duplicate, bad anatomy, plastic skin</div>
+        <p>Click <strong>Generate</strong> again. Your results will be noticeably better.</p>
+        <div class="note good"><strong>Pro tip:</strong> Save both prompts in a notes file. You will reuse them across every project.</div>
+        <button class="done-btn" onclick="markDone('sd1-6','prog-d1','lbl-d1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav"><button class="fwd" onclick="goSection('d2')">Next: Day 2 →</button></div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ DAY 2 ═══════════════════════════ -->
+<section class="section" id="sec-d2">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-day">2</div><div class="sec-label">Day 2 of 5</div></div>
+    <div class="sec-title">Explore the platform and find winning prompts</div>
+    <div class="sec-sub">Learn to steal prompts from top images, use the Explore tab, and generate your first batch of social media images.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-d2"></div></div><span class="progress-label" id="lbl-d2">0 of 5 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sd2-1">
+      <div class="step-top" onclick="toggleStep('sd2-1')">
+        <div class="step-num"><span class="num">1</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Open the Explore tab and search your niche</div><div class="step-preview">Left sidebar → Explore → search bar</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Click <strong>Explore</strong> in the left sidebar. This shows thousands of community-made images along with the exact prompts used to create them. It is a free prompt library.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">Explore</span><span class="arrow">→ search bar at top</span></div></div>
+        <p>In the search bar type your niche: "skincare product," "fitness lifestyle," "supplement bottle," "luxury beauty," "home decor." Hit Enter and browse results.</p>
+        <button class="done-btn" onclick="markDone('sd2-1','prog-d2','lbl-d2',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd2-2">
+      <div class="step-top" onclick="toggleStep('sd2-2')">
+        <div class="step-num"><span class="num">2</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Click any image to reveal its full prompt</div><div class="step-preview">Click image → see prompt panel on right side</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Click on any image you like. A panel opens on the right showing the full prompt, negative prompt, model name, and settings used. Look for a <strong>"Use this prompt"</strong> button or copy icon and click it.</p>
+        <div class="note info"><strong>Note:</strong> You are not stealing. Community prompts on OpenArt are shared for use. This is the fastest way to learn what works.</div>
+        <button class="done-btn" onclick="markDone('sd2-2','prog-d2','lbl-d2',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd2-3">
+      <div class="step-top" onclick="toggleStep('sd2-3')">
+        <div class="step-num"><span class="num">3</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Remix the found prompt for your product</div><div class="step-preview">Paste prompt → change the subject only → keep everything else</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Go back to Create page. Paste the copied prompt. Now edit <strong>only the subject</strong> — keep all style, lighting, and quality words exactly as they are.</p>
+        <div class="prompt">ORIGINAL: woman holding perfume bottle in marble bathroom, morning light, editorial photography, 4K, sharp
+YOUR EDIT: woman holding [your product] in marble bathroom, morning light, editorial photography, 4K, sharp</div>
+        <p>Generate and compare. You just inherited the visual quality of a top-performing image for your own product.</p>
+        <button class="done-btn" onclick="markDone('sd2-3','prog-d2','lbl-d2',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd2-4">
+      <div class="step-top" onclick="toggleStep('sd2-4')">
+        <div class="step-num"><span class="num">4</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Generate 4 images at once using batch mode</div><div class="step-preview">Number of images setting → set to 4</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>In the left panel look for <strong>Number of images</strong> or <strong>Batch size</strong> — usually shown as 1 / 2 / 4 buttons. Set it to <strong>4</strong>.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to find it</div><div class="click-path"><span class="crumb">Left panel</span><span class="arrow">→ scroll down →</span><span class="crumb">Number of images</span><span class="arrow">→</span><span class="crumb">4</span></div></div>
+        <p>Click Generate. OpenArt runs the same prompt 4 times simultaneously. Pick the best one. Never rely on a single generation.</p>
+        <button class="done-btn" onclick="markDone('sd2-4','prog-d2','lbl-d2',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd2-5">
+      <div class="step-top" onclick="toggleStep('sd2-5')">
+        <div class="step-num"><span class="num">5</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Download your image</div><div class="step-preview">Hover over image → download icon</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Hover over the image you want to keep. A set of icons appears. Click the <strong>download icon</strong> (arrow pointing down) — usually at the bottom right of the image.</p>
+        <p>The image saves to your Downloads folder as a PNG. Start a folder on your desktop called "OpenArt outputs" organized by date and campaign.</p>
+        <div class="note good"><strong>Tip:</strong> Start a folder on your desktop called "OpenArt outputs" organized by date and campaign. You will generate hundreds — keep them organized.</div>
+        <button class="done-btn" onclick="markDone('sd2-5','prog-d2','lbl-d2',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav">
+    <button onclick="goSection('d1')">← Day 1</button>
+    <button class="fwd" onclick="goSection('d3')">Next: Day 3 →</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ DAY 3 ═══════════════════════════ -->
+<section class="section" id="sec-d3">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-day">3</div><div class="sec-label">Day 3 of 5</div></div>
+    <div class="sec-title">Edit images with Canvas — inpaint, outpaint, remove backgrounds</div>
+    <div class="sec-sub">The Canvas tool is where you edit existing images. Three techniques every marketer uses daily.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-d3"></div></div><span class="progress-label" id="lbl-d3">0 of 5 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sd3-1">
+      <div class="step-top" onclick="toggleStep('sd3-1')">
+        <div class="step-num"><span class="num">1</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Open Canvas from the sidebar</div><div class="step-preview">Left sidebar → Canvas → Upload image</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Click <strong>Canvas</strong> in the left sidebar. Click <strong>Upload image</strong> and select one of the images you downloaded on Day 2. The image loads onto the canvas.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">Canvas</span><span class="arrow">→</span><span class="crumb">Upload image</span></div></div>
+        <button class="done-btn" onclick="markDone('sd3-1','prog-d3','lbl-d3',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd3-2">
+      <div class="step-top" onclick="toggleStep('sd3-2')">
+        <div class="step-num"><span class="num">2</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Remove the background in one click</div><div class="step-preview">Click image → right-click or right panel → Remove background</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>With your image on the canvas, click it once to select it. Find <strong>"Remove background"</strong> — in the right panel, top toolbar, or right-click menu.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to find it</div><div class="click-path"><span class="crumb">Click image</span><span class="arrow">→</span><span class="crumb">Right panel or right-click</span><span class="arrow">→</span><span class="crumb">Remove background</span></div></div>
+        <p>OpenArt uses AI to cut out the background in ~5 seconds. The result is your subject on a transparent PNG — place it on any background or scene. Replaces remove.bg and Photoshop for simple cutouts.</p>
+        <button class="done-btn" onclick="markDone('sd3-2','prog-d3','lbl-d3',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd3-3">
+      <div class="step-top" onclick="toggleStep('sd3-3')">
+        <div class="step-num"><span class="num">3</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Inpaint — erase part of an image and regenerate it</div><div class="step-preview">Brush tool → paint a mask over the area → describe what goes there</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Inpainting lets you erase any region and have AI redraw just that area. Example: there is a coffee mug in a scene and you want your supplement bottle there instead.</p>
+        <div class="click-path-wrap"><div class="click-label">How to do it</div><div class="click-path"><span class="crumb">Canvas toolbar</span><span class="arrow">→</span><span class="crumb">Brush / Mask tool</span><span class="arrow">→ paint over area →</span><span class="crumb">Inpaint button</span></div></div>
+        <p>Select the brush tool → paint over the object to replace → a colored overlay shows the mask → in the prompt box describe what should replace it → click Generate.</p>
+        <div class="note warn"><strong>Tip:</strong> Keep your mask slightly larger than the object. Too small = visible seams at the edges.</div>
+        <button class="done-btn" onclick="markDone('sd3-3','prog-d3','lbl-d3',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd3-4">
+      <div class="step-top" onclick="toggleStep('sd3-4')">
+        <div class="step-num"><span class="num">4</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Outpaint — extend the image beyond its edges</div><div class="step-preview">Drag canvas edge outward → paint new area → generate</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Outpainting expands the canvas beyond the original image. Need a 1:1 image in 16:9 for a banner? Outpaint the sides and the AI continues the scene.</p>
+        <div class="click-path-wrap"><div class="click-label">How to do it</div><div class="click-path"><span class="crumb">Drag image edge outward</span><span class="arrow">→</span><span class="crumb">Brush tool</span><span class="arrow">→ paint empty area →</span><span class="crumb">Generate</span></div></div>
+        <div class="note info"><strong>Key:</strong> Use vague prompts for outpainting: "continuation of background, same lighting and style." Specific prompts cause visual seams.</div>
+        <button class="done-btn" onclick="markDone('sd3-4','prog-d3','lbl-d3',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd3-5">
+      <div class="step-top" onclick="toggleStep('sd3-5')">
+        <div class="step-num"><span class="num">5</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Use img2img to create ad variations</div><div class="step-preview">Create page → Image input tab → upload → set denoising strength 0.5</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Img2img uses an existing image as a starting point and repaints it. This is how you generate 10 ad variations from 1 winning image.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to find img2img</div><div class="click-path"><span class="crumb">Create page</span><span class="arrow">→ image icon above prompt →</span><span class="crumb">Upload reference image</span><span class="arrow">→ set</span><span class="crumb">Strength: 0.5</span></div></div>
+        <ul class="checklist">
+          <li>0.3 = tiny changes, same composition</li>
+          <li>0.5 = noticeable variation, same structure (best for ad testing)</li>
+          <li>0.7 = significantly different look</li>
+          <li>0.9 = barely resembles original</li>
+        </ul>
+        <button class="done-btn" onclick="markDone('sd3-5','prog-d3','lbl-d3',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav">
+    <button onclick="goSection('d2')">← Day 2</button>
+    <button class="fwd" onclick="goSection('d4')">Next: Day 4 →</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ DAY 4 ═══════════════════════════ -->
+<section class="section" id="sec-d4">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-day">4</div><div class="sec-label">Day 4 of 5</div></div>
+    <div class="sec-title">Train a custom model on your product or brand</div>
+    <div class="sec-sub">Train AI on your specific product so every image you generate is unmistakably yours. This is the feature that separates you from everyone else.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-d4"></div></div><span class="progress-label" id="lbl-d4">0 of 5 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sd4-1">
+      <div class="step-top" onclick="toggleStep('sd4-1')">
+        <div class="step-num"><span class="num">1</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Prepare 20–30 photos of your product</div><div class="step-preview">Do this before opening OpenArt — gather photos first</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Photograph your product from multiple angles and conditions. Shoot on your phone — your camera is more than enough.</p>
+        <ul class="checklist">
+          <li>Front face, label clearly visible</li>
+          <li>Back and side views</li>
+          <li>Close-up of label or texture</li>
+          <li>On white/neutral background (at least 10 shots)</li>
+          <li>Natural daylight on a table</li>
+          <li>Dark background for contrast</li>
+          <li>Held in a hand (shows scale)</li>
+          <li>Angled 45 degrees from above</li>
+        </ul>
+        <p>Minimum resolution: 512×512 px. Put all photos in a folder on your desktop.</p>
+        <div class="note warn"><strong>Important:</strong> Do not mix multiple different products in one training set. Train one model per product.</div>
+        <button class="done-btn" onclick="markDone('sd4-1','prog-d4','lbl-d4',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd4-2">
+      <div class="step-top" onclick="toggleStep('sd4-2')">
+        <div class="step-num"><span class="num">2</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Go to My Models and start a new training</div><div class="step-preview">Left sidebar → My Models → Train new model</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">My Models</span><span class="arrow">→</span><span class="crumb">Train new model</span></div></div>
+        <p>A training wizard opens. You will go through a few screens: upload photos, set captions, configure settings, launch training. The next steps walk you through each screen.</p>
+        <button class="done-btn" onclick="markDone('sd4-2','prog-d4','lbl-d4',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd4-3">
+      <div class="step-top" onclick="toggleStep('sd4-3')">
+        <div class="step-num"><span class="num">3</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Upload photos, set subject type, set your trigger word</div><div class="step-preview">Subject type: Product/Object — trigger word: a made-up nonsense word</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Drag all your product photos into the upload area. Then set these two fields:</p>
+        <div class="click-path-wrap"><div class="click-label">Settings to enter</div><div class="click-path"><span class="crumb">Subject type</span><span class="arrow">→</span><span class="crumb">Product / Object</span><span class="arrow">and</span><span class="crumb">Trigger word</span><span class="arrow">→</span><span class="crumb">myprd01</span></div></div>
+        <p>The trigger word must be a nonsense word the AI has never seen. Good: <strong>myprd01</strong>, <strong>xkbottle</strong>, <strong>focusfuel1</strong>. Bad: "bottle," "product," "supplement" — these confuse training.</p>
+        <div class="note warn"><strong>Critical:</strong> Write your trigger word down somewhere permanent. If you lose it, you cannot use the model.</div>
+        <button class="done-btn" onclick="markDone('sd4-3','prog-d4','lbl-d4',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd4-4">
+      <div class="step-top" onclick="toggleStep('sd4-4')">
+        <div class="step-num"><span class="num">4</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Review auto-captions and launch training</div><div class="step-preview">Every caption must contain your trigger word — edit any that don't</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>OpenArt auto-captions each photo. Click through every single one. Every caption must start with your trigger word.</p>
+        <p>Good caption: <strong>"myprd01 product, white background, front view, supplement bottle"</strong><br>Bad caption: <strong>"a bottle on a table"</strong> — missing trigger word. Click to edit and add it.</p>
+        <p>Set training steps to <strong>800–1000</strong> for products. Leave all other settings at default. Click <strong>Train</strong>. Training takes 10–30 minutes.</p>
+        <button class="done-btn" onclick="markDone('sd4-4','prog-d4','lbl-d4',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd4-5">
+      <div class="step-top" onclick="toggleStep('sd4-5')">
+        <div class="step-num"><span class="num">5</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Use your custom model to generate product images</div><div class="step-preview">Create page → Model dropdown → My Models → your model → use trigger word</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <div class="click-path-wrap"><div class="click-label">Where to go</div><div class="click-path"><span class="crumb">Create page</span><span class="arrow">→</span><span class="crumb">Model dropdown</span><span class="arrow">→</span><span class="crumb">My Models</span><span class="arrow">→ your model</span></div></div>
+        <p>Always start your prompt with your trigger word:</p>
+        <div class="prompt">myprd01 product on marble kitchen countertop, morning sunlight, lifestyle photography, aspirational, sharp focus, photorealistic</div>
+        <p>Generate 10 variations across different scenes: outdoor, office desk, bathroom shelf, gym bag. You now have 10 professional marketing images of your real product without a photoshoot.</p>
+        <div class="note good"><strong>LoRA weight:</strong> Find this in Advanced settings. Set to 0.75–0.85. At 1.0 the product dominates. At 0.5 it barely appears.</div>
+        <button class="done-btn" onclick="markDone('sd4-5','prog-d4','lbl-d4',5)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav">
+    <button onclick="goSection('d3')">← Day 3</button>
+    <button class="fwd" onclick="goSection('d5')">Next: Day 5 →</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ DAY 5 ═══════════════════════════ -->
+<section class="section" id="sec-d5">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-day">5</div><div class="sec-label">Day 5 of 5</div></div>
+    <div class="sec-title">Build a content production system and monetize</div>
+    <div class="sec-sub">Pull everything together into a repeatable workflow. By end of today you will have a system that produces 30 days of marketing images in one sitting.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-d5"></div></div><span class="progress-label" id="lbl-d5">0 of 6 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sd5-1">
+      <div class="step-top" onclick="toggleStep('sd5-1')">
+        <div class="step-num"><span class="num">1</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Open Workflows and understand the node editor</div><div class="step-preview">Left sidebar → Workflows → browse templates first</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Click <strong>Workflows</strong> in the left sidebar. This is a visual pipeline builder where you connect AI steps together like blocks. Each block (node) does one thing: generate, upscale, remove background, restore faces, etc.</p>
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">Workflows</span><span class="arrow">→</span><span class="crumb">Browse templates</span></div></div>
+        <p>Start by loading a "Marketing" or "Product photography" template. Study how nodes are connected before building your own.</p>
+        <div class="note info"><strong>Optional:</strong> Workflows can feel complex at first. If overwhelmed, skip to step 3 and come back here once basics are solid.</div>
+        <button class="done-btn" onclick="markDone('sd5-1','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd5-2">
+      <div class="step-top" onclick="toggleStep('sd5-2')">
+        <div class="step-num"><span class="num">2</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Build your 3-node marketing pipeline</div><div class="step-preview">Text to Image → Upscale → Remove Background → Output</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Click <strong>New workflow</strong>. Add these three nodes in order via the + button or node library:</p>
+        <div class="click-path-wrap"><div class="click-label">Node chain</div><div class="click-path"><span class="crumb">Text to Image</span><span class="arrow">→</span><span class="crumb">Upscale x2</span><span class="arrow">→</span><span class="crumb">Remove Background</span><span class="arrow">→</span><span class="crumb">Output</span></div></div>
+        <p>To connect nodes: drag the small circle on the right edge of one node and drop it on the left edge of the next. A line appears. Set your model and prompt in the Text to Image node. Click <strong>Run</strong>.</p>
+        <p>Click <strong>Save workflow</strong> and name it "Product cutout pipeline." Reuse this every time you need product images.</p>
+        <button class="done-btn" onclick="markDone('sd5-2','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd5-3">
+      <div class="step-top" onclick="toggleStep('sd5-3')">
+        <div class="step-num"><span class="num">3</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Write 12 master prompts across 4 content pillars</div><div class="step-preview">Google Sheet: 4 pillars × 3 prompts = 30-day content library</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Open a Google Sheet. Define 4 content pillars for your brand. Example for a beauty affiliate brand:</p>
+        <ul class="checklist">
+          <li>Pillar 1 — Lifestyle (person using product in a real scene)</li>
+          <li>Pillar 2 — Product close-up (beauty shot of the product itself)</li>
+          <li>Pillar 3 — Before/after result (visual transformation)</li>
+          <li>Pillar 4 — Flat lay (product styled with complementary items)</li>
+        </ul>
+        <p>Write 3 prompts per pillar = 12 master prompts. Note the aspect ratio and model for each. Run each prompt at batch size 4 = 48 raw images. Cull to the best 30. One session, one month of content.</p>
+        <button class="done-btn" onclick="markDone('sd5-3','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd5-4">
+      <div class="step-top" onclick="toggleStep('sd5-4')">
+        <div class="step-num"><span class="num">4</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Add text overlays in Canva — the two-tool workflow</div><div class="step-preview">Download from OpenArt → open in Canva → add copy and logo</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>OpenArt generates the visual. Canva adds the text, logo, and CTA. Never try to get the AI to put readable text in your image — use Canva for that.</p>
+        <div class="click-path-wrap"><div class="click-label">The workflow</div><div class="click-path"><span class="crumb">OpenArt</span><span class="arrow">→ download PNG →</span><span class="crumb">canva.com</span><span class="arrow">→ New design → upload PNG as background → add text</span></div></div>
+        <p>Export from Canva as JPG for social media (smaller file, faster load) and as PNG when you need transparency.</p>
+        <div class="note info"><strong>Note:</strong> Canva free plan is more than enough for this workflow.</div>
+        <button class="done-btn" onclick="markDone('sd5-4','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd5-5">
+      <div class="step-top" onclick="toggleStep('sd5-5')">
+        <div class="step-num"><span class="num">5</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Schedule images through Autoposter</div><div class="step-preview">Upload finished images → assign to post slots → set platform schedule</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <p>Load your 30 finished images into Autoposter and assign one per day. Caption formula for affiliate posts:</p>
+        <div class="prompt">Line 1: Benefit headline (what the product does)
+Line 2: Short social proof or context sentence
+Line 3: CTA — "Link in bio" or "See it on Amazon" + hashtags</div>
+        <p>Best posting times: Pinterest 8pm, Instagram 9am and 6pm, TikTok 7pm. Program these into Autoposter once — all future months auto-schedule correctly.</p>
+        <button class="done-btn" onclick="markDone('sd5-5','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sd5-6">
+      <div class="step-top" onclick="toggleStep('sd5-6')">
+        <div class="step-num"><span class="num">6</span><span class="check">✓</span></div>
+        <div class="step-info"><div class="step-title">Connect the OpenArt API to your Railway backend</div><div class="step-preview">openart.ai → Profile → Settings → API Keys → store in secrets vault</div></div>
+        <span class="step-chevron">▾</span>
+      </div>
+      <div class="step-body">
+        <div class="click-path-wrap"><div class="click-label">Get your API key</div><div class="click-path"><span class="crumb">openart.ai</span><span class="arrow">→</span><span class="crumb">Profile icon (top right)</span><span class="arrow">→</span><span class="crumb">Settings</span><span class="arrow">→</span><span class="crumb">API Keys</span><span class="arrow">→</span><span class="crumb">Create key</span></div></div>
+        <p>Store the key in your secrets vault at <code>/Users/mollah/Desktop/WEBSITES/secrets-vault</code> as <code>OPENART_API_KEY</code>. The basic Node.js call:</p>
+        <div class="prompt">POST https://api.openart.ai/api/v1/generate
+Headers: { Authorization: "Bearer YOUR_KEY" }
+Body: {
+  model: "openai/flux-1-schnell",
+  prompt: "your prompt here",
+  aspect_ratio: "2:3",
+  num_images: 4
+}</div>
+        <p>Response returns image URLs. Your backend downloads them, stores in Railway, and feeds into Autoposter automatically. Your entire content pipeline now runs without you.</p>
+        <button class="done-btn" onclick="markDone('sd5-6','prog-d5','lbl-d5',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav">
+    <button onclick="goSection('d4')">← Day 4</button>
+    <button class="fwd" onclick="goSection('a1')">Next: #1 AI Twin →</button>
+  </div>
+</div>
+</section>
+
+<!-- ═══════════════════════════ ANGLE TEMPLATE FUNCTION ═══════════════════════════ -->
+<!-- ANGLE #1 — AI TWIN -->
+<section class="section" id="sec-a1">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-1">#1</div><div class="sec-label">Highest priority angle</div></div>
+    <div class="sec-title">AI twin — your digital clone</div>
+    <div class="sec-sub">Train the AI on your face once. Generate yourself in any photo, any scene, any platform forever — no camera, no photographer, no scheduling.</div>
+    <div class="why-strip"><strong>Why this is #1:</strong> You have the Eric Coste pen name but no consistent face on it. One face LoRA training session fixes that permanently. Every book cover, newsletter, LinkedIn post, and affiliate site gets a real human face — yours — without a single photoshoot. One-time 30-minute setup with unlimited lifetime output.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a1"></div></div><span class="progress-label" id="lbl-a1">0 of 6 done</span></div>
+  </div>
+  <div class="steps">
+
+    <div class="step-card" id="sa1-1">
+      <div class="step-top" onclick="toggleStep('sa1-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Gather 30–50 photos of your face</div><div class="step-preview">Do this before opening OpenArt — variety of angles, lighting, expressions</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <p>Shoot on your phone in good natural light. You need variety across three dimensions:</p>
+        <ul class="checklist">
+          <li>Angles: straight on, 45 left, 45 right, slight downward tilt, slight upward tilt</li>
+          <li>Expressions: neutral, slight smile, full smile, serious, thoughtful — at least 5 shots each</li>
+          <li>Lighting: morning window, outdoor shade, indoor lamp, overcast outdoor</li>
+          <li>Distance: face only, face + shoulders, half body</li>
+          <li>Backgrounds: plain white wall, outdoors blurred, dark background, neutral grey</li>
+        </ul>
+        <div class="note warn"><strong>Important:</strong> No sunglasses, hats covering the forehead, or heavy filters. The AI needs to see your full face clearly in every image.</div>
+        <button class="done-btn" onclick="markDone('sa1-1','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sa1-2">
+      <div class="step-top" onclick="toggleStep('sa1-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Go to My Models and start a new training</div><div class="step-preview">Left sidebar → My Models → Train new model</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <div class="click-path-wrap"><div class="click-label">Where to click</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">My Models</span><span class="arrow">→</span><span class="crumb">Train new model</span></div></div>
+        <p>The training wizard opens. On the first screen you will see an upload area and fields for subject type and trigger word.</p>
+        <button class="done-btn" onclick="markDone('sa1-2','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sa1-3">
+      <div class="step-top" onclick="toggleStep('sa1-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Upload photos, set subject to Person, set trigger word</div><div class="step-preview">Subject type: Person — trigger word: ecprsn1</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <p>Drag all photos into the upload area. Then set:</p>
+        <div class="click-path-wrap"><div class="click-label">Settings</div><div class="click-path"><span class="crumb">Subject type</span><span class="arrow">→</span><span class="crumb">Person</span><span class="arrow">and</span><span class="crumb">Trigger word</span><span class="arrow">→</span><span class="crumb">ecprsn1</span></div></div>
+        <p>Good trigger words: <strong>ecprsn1</strong>, <strong>mollah77</strong>, <strong>ericc01</strong>. Bad: "man," "person," "Eric" — these already have meaning and confuse training.</p>
+        <div class="note warn"><strong>Critical:</strong> Write your trigger word down right now. If you lose it, you cannot use the model.</div>
+        <button class="done-btn" onclick="markDone('sa1-3','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sa1-4">
+      <div class="step-top" onclick="toggleStep('sa1-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Review captions — every one must have your trigger word</div><div class="step-preview">Set steps to 1500 for faces → click Train</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <p>Click through every auto-caption. Every one must start with your trigger word.</p>
+        <p><strong>Good:</strong> "ecprsn1 person, man facing forward, neutral expression, natural lighting"<br><strong>Bad:</strong> "a man with dark hair standing near a wall" — edit to add ecprsn1 at the start.</p>
+        <p>Set training steps to <strong>1500</strong> for faces (higher than product training — faces have more complexity). Leave all other settings at default. Click <strong>Train</strong>.</p>
+        <button class="done-btn" onclick="markDone('sa1-4','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sa1-5">
+      <div class="step-top" onclick="toggleStep('sa1-5')"><div class="step-num"><span class="num">5</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate yourself in 10 marketing scenarios</div><div class="step-preview">Create page → your face model → trigger word in every prompt</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <div class="click-path-wrap"><div class="click-label">Where to go</div><div class="click-path"><span class="crumb">Create page</span><span class="arrow">→</span><span class="crumb">Model dropdown</span><span class="arrow">→</span><span class="crumb">My Models</span><span class="arrow">→ your face model</span></div></div>
+        <p>Always start your prompt with your trigger word:</p>
+        <div class="prompt">ecprsn1 person, professional author headshot, plain white background, sharp focus, studio lighting, photorealistic</div>
+        <div class="prompt">ecprsn1 person, speaking on stage at a conference, crowd blurred, editorial photography</div>
+        <div class="prompt">ecprsn1 person, sitting at a clean desk with laptop, modern home office, warm natural light</div>
+        <div class="note good"><strong>LoRA weight:</strong> Find in Advanced settings. Set to 0.8. At 1.0 the face dominates. At 0.6 it barely appears. 0.75–0.85 is the sweet spot.</div>
+        <button class="done-btn" onclick="markDone('sa1-5','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+    <div class="step-card" id="sa1-6">
+      <div class="step-top" onclick="toggleStep('sa1-6')"><div class="step-num"><span class="num">6</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Extend to talking video with HeyGen</div><div class="step-preview">heygen.com → Create avatar → upload best face image → add script → export</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <p>OpenArt gives you still photos. HeyGen animates them into talking video. Together this is the complete AI twin stack.</p>
+        <div class="click-path-wrap"><div class="click-label">HeyGen workflow</div><div class="click-path"><span class="crumb">heygen.com</span><span class="arrow">→</span><span class="crumb">Create avatar</span><span class="arrow">→ upload best OpenArt face photo →</span><span class="crumb">Add script</span><span class="arrow">→</span><span class="crumb">Generate video</span></div></div>
+        <p>Type or paste your script. HeyGen animates your face speaking those exact words with realistic lip sync. Use cases: YouTube intro for affiliate sites, UGC-style Meta ad creative, author intro for Payhip book pages, newsletter welcome video in Beehiiv.</p>
+        <div class="tools"><span class="tool">OpenArt face LoRA</span><span class="tool">HeyGen</span><span class="tool">ElevenLabs voice</span><span class="tool">D-ID</span></div>
+        <div class="rev">Agency rate: $800 one-time to build a client AI twin + $500/mo for monthly video content production using it.</div>
+        <button class="done-btn" onclick="markDone('sa1-6','prog-a1','lbl-a1',6)">✓ Mark done</button>
+      </div>
+    </div>
+
+  </div>
+  <div class="day-nav"><button onclick="goSection('d5')">← Day 5</button><button class="fwd" onclick="goSection('a2')">Next: #2 Pinterest →</button></div>
+</div>
+</section>
+
+<!-- ANGLE #2 — PINTEREST -->
+<section class="section" id="sec-a2">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-2">#2</div><div class="sec-label">Revenue angle</div></div>
+    <div class="sec-title">Pinterest affiliate image machine</div>
+    <div class="sec-sub">Generate 100+ pins per week with zero manual photography. Every pin carries your Amazon Associates tag. Fastest affiliate income multiplier available.</div>
+    <div class="why-strip"><strong>Why this is #2:</strong> FocusFuel and CreatorPicks are already live. The affiliate infrastructure exists. All that is missing is volume of high-quality pinnable images. This is money left on the table every day you delay.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a2"></div></div><span class="progress-label" id="lbl-a2">0 of 5 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa2-1"><div class="step-top" onclick="toggleStep('sa2-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Set aspect ratio to 2:3 — every Pinterest image uses this</div><div class="step-preview">Create page → Aspect ratio → 2:3</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">Where to set it</div><div class="click-path"><span class="crumb">Create page</span><span class="arrow">→</span><span class="crumb">Aspect ratio</span><span class="arrow">→</span><span class="crumb">2:3</span><span class="arrow">(tall rectangle)</span></div></div><p>Pinterest images must be tall to perform. A 2:3 ratio takes up more feed real estate and gets more impressions. Set this and never change it for Pinterest work. Also set batch size to 4.</p><button class="done-btn" onclick="markDone('sa2-1','prog-a2','lbl-a2',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa2-2"><div class="step-top" onclick="toggleStep('sa2-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Write your Pinterest prompt formula</div><div class="step-preview">Lifestyle scene + product + warm aesthetic + white space at top for text overlay</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Converting Pinterest images need: aspirational lifestyle scene, warm/clean palette, white space at the top (for Canva text overlay), product visible but not dominant.</p><div class="prompt">woman at marble vanity applying [product], morning light through sheer curtains, warm tones, clean minimal aesthetic, soft focus background, white space at top of frame, editorial lifestyle photography, 2:3, photorealistic</div><div class="note info"><strong>Critical:</strong> The "white space at top" instruction ensures the AI leaves room for your headline text in Canva.</div><button class="done-btn" onclick="markDone('sa2-2','prog-a2','lbl-a2',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa2-3"><div class="step-top" onclick="toggleStep('sa2-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Batch generate 40 images per product in one session</div><div class="step-preview">10 prompt variations × batch 4 = 40 images → cull to best 10</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>For each affiliate product, write 10 prompt variations by changing setting and subject. Run each at batch size 4 = 40 raw images per product. Cull to best 10 — these become your 10 pins. For 5 products = 50 pins generated in an afternoon.</p><p>Download all to a folder organized by product name.</p><button class="done-btn" onclick="markDone('sa2-3','prog-a2','lbl-a2',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa2-4"><div class="step-top" onclick="toggleStep('sa2-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Add text overlay and affiliate URL in Canva</div><div class="step-preview">canva.com → 1000×1500px → upload image → headline + URL</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">Canva workflow</div><div class="click-path"><span class="crumb">canva.com</span><span class="arrow">→ New design 1000×1500px →</span><span class="crumb">Uploads</span><span class="arrow">→ OpenArt image as background → add text</span></div></div>
+      <div class="prompt">Line 1 (large): Benefit headline — "This changed my morning routine"
+Line 2 (smaller): Context — "Found on Amazon for under $35"
+Line 3 (small, bottom): Your URL — focusfuel.live</div><button class="done-btn" onclick="markDone('sa2-4','prog-a2','lbl-a2',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa2-5"><div class="step-top" onclick="toggleStep('sa2-5')"><div class="step-num"><span class="num">5</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Schedule 7 pins per day through Autoposter</div><div class="step-preview">Autoposter Pinterest queue → upload batch → 8pm Las Vegas time</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Load all finished pins into Autoposter's Pinterest queue. Set schedule to 7 pins/day at 8pm Las Vegas time. Pinterest rewards consistent daily posting over infrequent large batches.</p><p>50 pins at 7/day = 7 days runway. Run a new batch session weekly. After 4 weeks: 200+ pins in rotation driving affiliate traffic 24/7 with zero ongoing effort.</p><div class="rev">Target: 200 pins/mo across 5 products. At 0.5% CTR and 8% average commission this compounds significantly at volume.</div><button class="done-btn" onclick="markDone('sa2-5','prog-a2','lbl-a2',5)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a1')">← #1 AI Twin</button><button class="fwd" onclick="goSection('a3')">Next: #3 Agency →</button></div>
+</div>
+</section>
+
+<!-- ANGLE #3 — AGENCY -->
+<section class="section" id="sec-a3">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-3">#3</div><div class="sec-label">Revenue angle</div></div>
+    <div class="sec-title">EBSS agency service offering</div>
+    <div class="sec-sub">Package everything as a billable monthly retainer. Two Starter clients alone covers $1,780/mo before any other income.</div>
+    <div class="why-strip"><strong>Why this is #3:</strong> Las Vegas has thousands of restaurants, spas, fitness studios, and boutique brands paying $500–$2,000/mo for social media content that looks worse than what you can produce in an afternoon. Your affiliate sites are the proof of concept.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a3"></div></div><span class="progress-label" id="lbl-a3">0 of 5 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa3-1"><div class="step-top" onclick="toggleStep('sa3-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Define your three service tiers</div><div class="step-preview">Starter $890 · Growth $1,780 · Scale $3,500 — all reduce to 8</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <ul class="checklist">
+          <li><strong>Starter — $890/mo:</strong> 30 custom AI images/mo, 2 platforms (Instagram + Pinterest), batch-delivered monthly, standard prompt library</li>
+          <li><strong>Growth — $1,780/mo:</strong> 80 images + 8 animated clips/mo, 4 platforms, custom LoRA trained on client product, monthly A/B creative report</li>
+          <li><strong>Scale — $3,500/mo:</strong> Unlimited generation, full Autoposter integration deployed for client, prompt rotation system on Railway, weekly delivery + performance review</li>
+        </ul>
+        <p>One-time add-ons: Custom model training $800. Workflow pipeline build $1,700. AI twin setup $800.</p>
+        <button class="done-btn" onclick="markDone('sa3-1','prog-a3','lbl-a3',5)">✓ Mark done</button>
+      </div>
+    </div>
+    <div class="step-card" id="sa3-2"><div class="step-top" onclick="toggleStep('sa3-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Build a proof-of-concept portfolio from your own sites</div><div class="step-preview">Screenshot before/after from FocusFuel and CreatorPicks</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Run your affiliate sites on AI images for 30 days and document everything. Before vs after images, Pinterest click data, any affiliate revenue change.</p><p>Create a portfolio page at ebssweb.com/ai-creative with 5–6 before/after pairs and a short service explanation. Even without big revenue numbers, a visual demo sells the service.</p><button class="done-btn" onclick="markDone('sa3-2','prog-a3','lbl-a3',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa3-3"><div class="step-top" onclick="toggleStep('sa3-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Train a demo model on a local business vertical</div><div class="step-preview">Pick spa/gym/restaurant — train a sample style LoRA — generate 10 samples</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Source 20 stock photos of a local business niche (spa, gym, boutique hotel). Train a generic "spa aesthetic" LoRA on them. Generate 10 sample images. When you approach an owner, say: "here is what your social media would look like" and show them specific images. A live demo closes faster than any pitch deck. This demo takes 45 minutes and can be reused across every sales conversation in that niche.</p><button class="done-btn" onclick="markDone('sa3-3','prog-a3','lbl-a3',5)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa3-4"><div class="step-top" onclick="toggleStep('sa3-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Set up client intake and delivery workflow</div><div class="step-preview">Google Form brief → 12 master prompts → 30 images → Google Drive delivery</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body">
+        <ul class="checklist">
+          <li>Google Form: client fills in brand colors, tone, product type, target customer</li>
+          <li>Translate answers into 12 master prompts</li>
+          <li>Generate 48 images, cull to 30, add client logo in Canva</li>
+          <li>Deliver via shared Google Drive folder labeled by month</li>
+          <li>Send a short Loom video walkthrough of that month's images</li>
+        </ul>
+        <p>Total production time per Starter client: 3–4 hours per month. At $890 that is ~$220/hour effective rate.</p>
+        <button class="done-btn" onclick="markDone('sa3-4','prog-a3','lbl-a3',5)">✓ Mark done</button>
+      </div>
+    </div>
+    <div class="step-card" id="sa3-5"><div class="step-top" onclick="toggleStep('sa3-5')"><div class="step-num"><span class="num">5</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Land your first two Starter clients</div><div class="step-preview">Target Las Vegas service businesses with active Instagram but weak photos</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Target businesses that already post on Instagram but whose images look like phone photos or generic stock. Spas, salons, gyms, boutique hotels, restaurants, juice bars.</p><p>The pitch: "I noticed your Instagram is active but the photos don't match the quality of your actual space. I produce 30 custom AI lifestyle images per month that look like editorial magazine photos. $890/mo. Here are examples."</p><div class="rev">Two Starter + one Growth = $3,560/mo retainer base. Scale one client = $3,500/mo from a single relationship.</div><button class="done-btn" onclick="markDone('sa3-5','prog-a3','lbl-a3',5)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a2')">← #2 Pinterest</button><button class="fwd" onclick="goSection('a4')">Next: #4 Ad Creatives →</button></div>
+</div>
+</section>
+
+<!-- ANGLES #4–#9 (condensed but complete) -->
+<section class="section" id="sec-a4">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#4</div><div class="sec-label">Growth angle</div></div>
+    <div class="sec-title">Paid ad creative factory</div>
+    <div class="sec-sub">Generate 20 Meta or TikTok ad creatives per campaign. Test all of them. Let data pick the winner instead of guessing.</div>
+    <div class="why-strip"><strong>Why this is #4:</strong> Ad creative is the #1 variable in paid campaign performance. Most brands test 2–3 creatives. You can test 20 for the cost of zero photoshoots — a structural advantage that compounds every campaign.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a4"></div></div><span class="progress-label" id="lbl-a4">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa4-1"><div class="step-top" onclick="toggleStep('sa4-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate your control creative — the baseline image</div><div class="step-preview">FLUX, 4:5 ratio, batch 4 — pick the sharpest as your control</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Generate your single best image for the campaign. This is your control. Use FLUX, 4:5 ratio, batch size 4, pick the sharpest result.</p><div class="prompt">woman in her 30s, [product] in hand, clean bright kitchen, warm morning light, aspirational, calm, editorial lifestyle photography, sharp focus, photorealistic, 4:5 ratio</div><p>Download this as your control image. You will pass it through img2img to create all variations from it.</p><button class="done-btn" onclick="markDone('sa4-1','prog-a4','lbl-a4',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa4-2"><div class="step-top" onclick="toggleStep('sa4-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Use img2img at 0.5 strength to create 5 variations</div><div class="step-preview">Upload control → strength 0.5 → change one variable per run</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Upload control image. Set strength to 0.5. Change ONE variable per run, batch 4:</p>
+        <ul class="checklist">
+          <li>Variation 1: gym instead of kitchen</li>
+          <li>Variation 2: woman in her 50s</li>
+          <li>Variation 3: urgent and problem-aware mood</li>
+          <li>Variation 4: cool blue lighting instead of warm</li>
+          <li>Variation 5: extreme close-up on product</li>
+        </ul>
+        <p>5 runs × 4 batch = 20 variations + 1 control = 21 creatives from one session.</p><button class="done-btn" onclick="markDone('sa4-2','prog-a4','lbl-a4',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa4-3"><div class="step-top" onclick="toggleStep('sa4-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Tag each image with its variable before uploading to ads manager</div><div class="step-preview">Rename files: campaign-variable-number.jpg</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Rename every image file with its variable before uploading: <strong>supp-kitchen-warm-01.jpg</strong>, <strong>supp-gym-cool-01.jpg</strong>.</p><p>When "gym-cool" creative has 2x CTR of "kitchen-warm," you know the winning variables. Your next batch leans into those. This turns ad spend into a learning system.</p><button class="done-btn" onclick="markDone('sa4-3','prog-a4','lbl-a4',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa4-4"><div class="step-top" onclick="toggleStep('sa4-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate iteration 2 from the winner</div><div class="step-preview">Top performer → img2img → 5 more variations → repeat the loop</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>After 7–10 days identify your top 2 performing creatives. Pass through img2img at 0.5 strength, generate 5 new variations each = 10 new creatives grounded in actual performance data, not guesses.</p><div class="rev">Agency offer: "AI creative testing package" — 20 creatives/mo + performance report. $1,700/mo.</div><button class="done-btn" onclick="markDone('sa4-4','prog-a4','lbl-a4',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a3')">← #3 Agency</button><button class="fwd" onclick="goSection('a5')">Next: #5 Newsletter →</button></div>
+</div>
+</section>
+
+<section class="section" id="sec-a5">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#5</div><div class="sec-label">Your brand</div></div>
+    <div class="sec-title">Upgrade Letter newsletter visuals</div>
+    <div class="sec-sub">Replace stock photos in every Beehiiv edition with custom AI lifestyle images. Better visuals = higher affiliate click-through per send.</div>
+    <div class="why-strip"><strong>Why this is #5:</strong> You are already in Phase 3 of The Upgrade Letter. Swapping stock for custom AI images costs ~2 hours per edition and meaningfully upgrades perceived quality — which is what separates a newsletter people share from one they skim.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a5"></div></div><span class="progress-label" id="lbl-a5">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa5-1"><div class="step-top" onclick="toggleStep('sa5-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Define the Upgrade Letter visual aesthetic as a reusable style suffix</div><div class="step-preview">Codify warm, editorial, luxury beauty into a prompt suffix you paste every time</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Create a style suffix you append to every newsletter prompt. The subject changes each edition — the aesthetic never does.</p><div class="prompt">...warm golden tones, soft natural light, editorial beauty photography, clean minimal composition, aspirational lifestyle, magazine-quality, 16:9 wide crop for newsletter hero</div><p>Save this in your notes. Paste at the end of every Upgrade Letter prompt.</p><button class="done-btn" onclick="markDone('sa5-1','prog-a5','lbl-a5',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa5-2"><div class="step-top" onclick="toggleStep('sa5-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate 4 images per edition — 1 hero + 3 product inline</div><div class="step-preview">1 wide 16:9 hero banner + 3 square 1:1 product images</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Generate before writing — let visuals inform copy. For each edition: one 16:9 hero (scene-setting), three 1:1 squares (one per featured product in lifestyle context). For the "25 Luxury Beauty Finds" lead magnet: generate all 25 product images in one 3-hour batch session.</p><button class="done-btn" onclick="markDone('sa5-2','prog-a5','lbl-a5',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa5-3"><div class="step-top" onclick="toggleStep('sa5-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Upload images to Beehiiv and link each to your affiliate URL</div><div class="step-preview">Beehiiv editor → Insert image → upload → wrap in affiliate hyperlink</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">In Beehiiv editor</div><div class="click-path"><span class="crumb">New post</span><span class="arrow">→</span><span class="crumb">Insert block</span><span class="arrow">→</span><span class="crumb">Image</span><span class="arrow">→ upload → click image → add hyperlink → paste affiliate URL with ericcoste-20 tag</span></div></div><p>Every product image should be clickable. This creates a second click path on top of any text links — subscribers who click the image land directly on the Amazon product page.</p><button class="done-btn" onclick="markDone('sa5-3','prog-a5','lbl-a5',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa5-4"><div class="step-top" onclick="toggleStep('sa5-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Build a 4-week image bank in one monthly session</div><div class="step-preview">16 images at once — 4 heroes + 12 product images for 4 editions</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Do not generate edition by edition. Once a month, generate 4 heroes + 12 product images = full month of visuals in under 2 hours. Store in Google Drive: "upgrade-letter/2026-06/hero.jpg". When you sit down to write each edition, the visuals are already there.</p><div class="rev">Better visuals increase share rate, which grows the list, which increases total affiliate revenue per send — compounding effect.</div><button class="done-btn" onclick="markDone('sa5-4','prog-a5','lbl-a5',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a4')">← #4 Ad Creatives</button><button class="fwd" onclick="goSection('a6')">Next: #6 Ebook Covers →</button></div>
+</div>
+</section>
+
+<section class="section" id="sec-a6">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#6</div><div class="sec-label">Revenue angle</div></div>
+    <div class="sec-title">Ebook and digital product covers</div>
+    <div class="sec-sub">Generate unlimited cover concepts for every title on Payhip and KDP. A better cover directly increases conversion rate on the sales page — forever.</div>
+    <div class="why-strip"><strong>Why this is #6:</strong> You have multiple books live on Payhip and Amazon KDP. A better cover is a one-time improvement per book that pays indefinitely. Takes about 2 hours per title.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a6"></div></div><span class="progress-label" id="lbl-a6">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa6-1"><div class="step-top" onclick="toggleStep('sa6-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate 8 cover art concepts per book</div><div class="step-preview">2 concept prompts × batch 4 = 8 art options — no text, art only</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Generate the art layer first in OpenArt, then add title and author name in Canva. Never try to get AI to render readable text — it will fail.</p><p>For "The Hidden Laws of Money": two concept prompts, batch 4 each = 8 options.</p><div class="prompt">abstract visualization of hidden financial laws, golden geometry, dark background, mysterious and authoritative, book cover art style, 2:3 ratio, digital illustration, cinematic lighting</div><div class="prompt">old leather-bound book open to glowing pages, light rays from text, dark studio background, editorial, high contrast, mysterious and premium, 2:3 ratio</div><button class="done-btn" onclick="markDone('sa6-1','prog-a6','lbl-a6',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa6-2"><div class="step-top" onclick="toggleStep('sa6-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Add title and author name in Canva</div><div class="step-preview">canva.com → book cover template → upload art → add text layers</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">Canva workflow</div><div class="click-path"><span class="crumb">canva.com</span><span class="arrow">→ search "book cover" template →</span><span class="crumb">Background</span><span class="arrow">→ upload OpenArt art → delete template text → add your own</span></div></div><p>Typography rules: title large serif or bold sans-serif, subtitle smaller, author name smallest at bottom. Keep text in top or bottom third — never centered over the art's focal point. Finance books: dark backgrounds with gold or white text read as premium.</p><button class="done-btn" onclick="markDone('sa6-2','prog-a6','lbl-a6',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa6-3"><div class="step-top" onclick="toggleStep('sa6-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate a 3D book mockup for the sales page</div><div class="step-preview">Search "book mockup" in Explore → use inpainting to apply your cover</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Search "book mockup" in the Explore tab. Find one with good lighting. Get the prompt. Modify to match your cover color/texture, or use Canvas inpainting to replace the book cover texture with your actual cover image. Alternatively: Placeit.net — upload your Canva export and they auto-wrap it onto a 3D book in seconds.</p><button class="done-btn" onclick="markDone('sa6-3','prog-a6','lbl-a6',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa6-4"><div class="step-top" onclick="toggleStep('sa6-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">A/B test 2 cover versions on Payhip</div><div class="step-preview">Cover A for 30 days → record conversion rate → swap to Cover B → compare</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Run cover A for 30 days, record Payhip conversion rate. Swap to cover B for 30 days, compare. Winning cover stays permanently. Repeat when you want to challenge it.</p><p>A 1% improvement in conversion rate on 500 visits/month = 5 more sales. On a $17 book that is $85/mo more from a single image change.</p><div class="rev">Agency offer: "Digital product cover refresh" — 3 cover concepts + mockup. $800 flat.</div><button class="done-btn" onclick="markDone('sa6-4','prog-a6','lbl-a6',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a5')">← #5 Newsletter</button><button class="fwd" onclick="goSection('a7')">Next: #7 AI Video →</button></div>
+</div>
+</section>
+
+<section class="section" id="sec-a7">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#7</div><div class="sec-label">Multiplier</div></div>
+    <div class="sec-title">AI video from static images</div>
+    <div class="sec-sub">Animate your OpenArt images into 3–6 second clips for Reels, TikTok, and ad creatives. Video outperforms static images 3–5x on average CTR.</div>
+    <div class="why-strip"><strong>Why this is #7:</strong> Video is more powerful but adds a layer of complexity. Master static image generation first (angles 1–6), then add video as a multiplier on top. The motion prompts are simple once you have image quality dialed in.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a7"></div></div><span class="progress-label" id="lbl-a7">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa7-1"><div class="step-top" onclick="toggleStep('sa7-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Open Workflows and add a video generation node</div><div class="step-preview">Left sidebar → Workflows → New workflow → + → Video → Kling node</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">Where to go</div><div class="click-path"><span class="crumb">Left sidebar</span><span class="arrow">→</span><span class="crumb">Workflows</span><span class="arrow">→</span><span class="crumb">New workflow</span><span class="arrow">→ + → search</span><span class="crumb">Video</span><span class="arrow">→ add</span><span class="crumb">Kling node</span></div></div><p>Connect: Image input node → Kling video node → Output node. That is the minimal video pipeline.</p><button class="done-btn" onclick="markDone('sa7-1','prog-a7','lbl-a7',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa7-2"><div class="step-top" onclick="toggleStep('sa7-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Upload best static image and write a motion prompt</div><div class="step-preview">Image input node → upload → Kling node → motion prompt field</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>In the Kling node motion prompt field, describe only the movement — not the scene (already in the image). Best motion prompts for marketing:</p><div class="prompt">slow gentle zoom in toward the product</div><div class="prompt">camera slowly pans left, subtle depth of field shift</div><div class="prompt">product rotates 30 degrees clockwise, soft lighting</div><div class="prompt">steam rising from the surface, slight shimmer</div><div class="note warn"><strong>Keep motion prompts short.</strong> Long complex prompts produce erratic, unusable motion.</div><button class="done-btn" onclick="markDone('sa7-2','prog-a7','lbl-a7',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa7-3"><div class="step-top" onclick="toggleStep('sa7-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Run workflow and download your video clip</div><div class="step-preview">Click Run → 60–90 seconds → download MP4</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Click Run. Video generation takes 60–90 seconds per clip. Output is a 3–6 second MP4. If motion is too aggressive or objects distort, reduce the motion intensity slider in Kling settings to 3–5 (scale of 0–10). Generate 3–4 motion variations of your best images.</p><button class="done-btn" onclick="markDone('sa7-3','prog-a7','lbl-a7',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa7-4"><div class="step-top" onclick="toggleStep('sa7-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Add captions in CapCut and schedule via Autoposter</div><div class="step-preview">capcut.com → upload clip → auto-caption → export 1080p → Autoposter</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Open capcut.com (free, browser-based). Upload clip. Add caption overlay. Export at 1080p. Load into Autoposter video queue — assign to TikTok, Instagram Reels, and YouTube Shorts simultaneously. One clip, three platforms, one upload.</p><div class="tools"><span class="tool">OpenArt Workflows</span><span class="tool">Kling AI node</span><span class="tool">CapCut</span><span class="tool">Autoposter video queue</span></div><div class="rev">Animated ad creatives upsell: +$500/mo on any existing retainer for 8 clips per month.</div><button class="done-btn" onclick="markDone('sa7-4','prog-a7','lbl-a7',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a6')">← #6 Ebook Covers</button><button class="fwd" onclick="goSection('a8')">Next: #8 SEO Images →</button></div>
+</div>
+</section>
+
+<section class="section" id="sec-a8">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#8</div><div class="sec-label">Quick win</div></div>
+    <div class="sec-title">SEO blog images at scale</div>
+    <div class="sec-sub">Custom hero and inline images for every article on FocusFuel, CreatorPicks, and PARSEUR 10X. On-topic images improve dwell time and perceived authority.</div>
+    <div class="why-strip"><strong>Why this is #8:</strong> Your affiliate sites are already indexed. Swapping generic stock for on-topic AI images is a simple improvement — under 10 minutes per article — and can be fully automated with your existing OpenArt API + Railway setup.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a8"></div></div><span class="progress-label" id="lbl-a8">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa8-1"><div class="step-top" onclick="toggleStep('sa8-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Convert article title into an image prompt</div><div class="step-preview">Extract the subject → add style suffix → generate at 16:9</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Every article title contains a hidden image prompt. Extract it and add a style suffix.</p><p>Article: "Best Focus Supplements for Remote Workers in 2026"</p><div class="prompt">remote worker at a standing desk with a supplement bottle nearby, focused and productive, modern home office, soft natural light, editorial lifestyle photography, sharp focus, photorealistic, 16:9</div><p>Always generate hero images at 16:9 for article headers. Generate 1:1 squares for inline images within article body.</p><button class="done-btn" onclick="markDone('sa8-1','prog-a8','lbl-a8',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa8-2"><div class="step-top" onclick="toggleStep('sa8-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Write alt text with the target keyword for every image</div><div class="step-preview">Always include the article's primary keyword in the alt text naturally</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Alt text is a direct SEO signal. Do not write generic alt text like "person at desk." Describe exactly what is in the image and work the keyword in naturally.</p><p>Keyword: "best focus supplements"<br>Alt text: <strong>"remote worker taking the best focus supplements at a standing desk in a modern home office"</strong></p><div class="note info"><strong>Automation:</strong> Add alt text generation to EBSS SEO Automator — OpenArt API generates image → Claude API generates alt text from the prompt → both stored together.</div><button class="done-btn" onclick="markDone('sa8-2','prog-a8','lbl-a8',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa8-3"><div class="step-top" onclick="toggleStep('sa8-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Batch generate images for all existing articles in one session</div><div class="step-preview">Export all article titles → write prompts → batch generate → organize by article</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Export a list of all article titles across FocusFuel, CreatorPicks, and PARSEUR 10X (you likely have 30–50 articles). Convert each to a prompt. Run each at batch size 2, download best result. Do all 50 in one 4-hour session. Organize into folders by site and article slug. Then replace header images in your CMS — one-time improvement that permanently upgrades all existing content.</p><button class="done-btn" onclick="markDone('sa8-3','prog-a8','lbl-a8',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa8-4"><div class="step-top" onclick="toggleStep('sa8-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Automate: new articles trigger OpenArt API automatically</div><div class="step-preview">Railway webhook → OpenArt API call → image stored → CMS upload</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Every time a new article is published, a webhook fires to your Railway backend which calls OpenArt API with a prompt derived from the article title.</p><div class="prompt">1. Receive article title from CMS webhook
+2. Call DeepSeek via OpenRouter: "Convert this article title to an OpenArt image prompt: [title]"
+3. Call OpenArt API with generated prompt, 16:9 ratio
+4. Download image to Railway /data/ volume
+5. Return image URL to CMS for auto-insertion as hero image</div><p>New content gets custom images automatically with zero manual work per article.</p><div class="tools"><span class="tool">OpenArt API</span><span class="tool">Railway backend</span><span class="tool">EBSS SEO Automator</span><span class="tool">OpenRouter DeepSeek</span></div><button class="done-btn" onclick="markDone('sa8-4','prog-a8','lbl-a8',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a7')">← #7 AI Video</button><button class="fwd" onclick="goSection('a9')">Next: #9 3D Product →</button></div>
+</div>
+</section>
+
+<section class="section" id="sec-a9">
+<div class="section-inner">
+  <div class="sec-header">
+    <div class="sec-meta"><div class="sec-rank rank-lo">#9</div><div class="sec-label">Advanced</div></div>
+    <div class="sec-title">3D and impossible product visualization</div>
+    <div class="sec-sub">Render your products in physically impossible scenes — floating in light beams, submerged in water, glowing against black. Hero visuals that make a $20 product look like a $200 one.</div>
+    <div class="why-strip"><strong>Why this is #9:</strong> This is the most visually stunning output from the entire stack, but it requires a trained custom product LoRA (Day 4) to be worth doing. Master everything else first. Then come back here for the premium visual layer that closes high-ticket clients.</div>
+    <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="prog-a9"></div></div><span class="progress-label" id="lbl-a9">0 of 4 done</span></div>
+  </div>
+  <div class="steps">
+    <div class="step-card" id="sa9-1"><div class="step-top" onclick="toggleStep('sa9-1')"><div class="step-num"><span class="num">1</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Switch to FLUX.1 Dev — required for 3D realism</div><div class="step-preview">Create page → Model dropdown → FLUX.1 Dev + steps 40 + CFG 7.5</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><div class="click-path-wrap"><div class="click-label">Where to change</div><div class="click-path"><span class="crumb">Create page</span><span class="arrow">→</span><span class="crumb">Model dropdown</span><span class="arrow">→</span><span class="crumb">FLUX.1 Dev</span></div></div><p>FLUX.1 Dev handles complex lighting physics — caustics, subsurface scattering, specular reflection — which makes 3D hero shots look photorealistic. Also: increase steps to 40 and set CFG to 7.5 in Advanced settings.</p><button class="done-btn" onclick="markDone('sa9-1','prog-a9','lbl-a9',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa9-2"><div class="step-top" onclick="toggleStep('sa9-2')"><div class="step-num"><span class="num">2</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Master the 3D lighting prompt formula</div><div class="step-preview">Trigger word + impossible context + specific light physics + black background</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>The formula: <strong>[trigger word + product] + [impossible/premium setting] + [specific light description] + [technical quality terms]</strong></p><div class="prompt">myprd01 product floating in mid-air, dramatic rim lighting from below, caustic light patterns on black background, ultra-macro photography, hyperrealistic, 8K, studio product shot</div><div class="prompt">myprd01 bottle submerged in crystal clear water, light refracting through liquid, bubbles, deep blue background, underwater editorial photography, sharp focus, photorealistic</div><div class="prompt">myprd01 product on a mirror surface, cinematic spotlight from above, long dramatic shadow, smoke wisps, luxury brand campaign aesthetic, black background, ultra-sharp</div><div class="prompt">myprd01 product surrounded by floating ingredients, golden particles, premium dark background, editorial cosmetics photography, sharp product, blurred particles</div><button class="done-btn" onclick="markDone('sa9-2','prog-a9','lbl-a9',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa9-3"><div class="step-top" onclick="toggleStep('sa9-3')"><div class="step-num"><span class="num">3</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Generate 10 hero visuals — cull to best 2 — upscale to 4K</div><div class="step-preview">4 prompts × batch 2 = 8 raw + 2 extras → pick top 2 → Upscale 4x workflow</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Run each of the 4 prompt templates at batch size 2 = 8 raw outputs. Add one more prompt of your own = 10 total. Pick your 2 absolute best — product looks real, lighting is dramatic, composition is striking.</p><p>Upscale both to 4K using the Upscale node in Workflows (image → Upscale 4x → output). At 4K these work for print, large-format digital signage, and website hero sections without pixelation.</p><button class="done-btn" onclick="markDone('sa9-3','prog-a9','lbl-a9',4)">✓ Mark done</button></div>
+    </div>
+    <div class="step-card" id="sa9-4"><div class="step-top" onclick="toggleStep('sa9-4')"><div class="step-num"><span class="num">4</span><span class="check">✓</span></div><div class="step-info"><div class="step-title">Use these as your agency "wow" visuals in client pitches</div><div class="step-preview">Generate impossible shots of their product before the meeting — show first, pitch second</div></div><span class="step-chevron">▾</span></div>
+      <div class="step-body"><p>Before a client pitch, take their product (from their website or a photo they send) and generate 2–3 impossible hero shots. Show these at the start of the meeting before you mention price.</p><p>A business owner who has only ever seen their product on a white background will be stunned to see it floating in caustic light on a mirror surface. The visual does more selling in 10 seconds than a 30-minute pitch.</p><p>This is also the visual that justifies premium pricing. When you show $3,500/mo Scale tier to a client who has just seen what you can produce, it does not feel expensive — it feels like the right investment.</p><div class="tools"><span class="tool">FLUX.1 Dev</span><span class="tool">Custom product LoRA</span><span class="tool">Upscale 4x workflow</span></div><div class="rev">Hero visual session service: $1,700 flat — 5 impossible product shots at 4K. One of the highest-margin single deliverables in the stack.</div><button class="done-btn" onclick="markDone('sa9-4','prog-a9','lbl-a9',4)">✓ Mark done</button></div>
+    </div>
+  </div>
+  <div class="day-nav"><button onclick="goSection('a8')">← #8 SEO Images</button><button class="fwd" onclick="goSection('home')">← Back to overview</button></div>
+</div>
+</section>
+
+<footer class="footer">Built for EBSS Web Studio · Eric Coste · OpenArt for Sales &amp; Marketing</footer>
+
+<script>
+var counts = {};
+var totals = {};
+
+/* ── section → group + tab mapping ── */
+var sectionMeta = {
+  home:  { group: null,     tab: null },
+  d1:    { group: 'days',   tab: 'ntab-d1' },
+  d2:    { group: 'days',   tab: 'ntab-d2' },
+  d3:    { group: 'days',   tab: 'ntab-d3' },
+  d4:    { group: 'days',   tab: 'ntab-d4' },
+  d5:    { group: 'days',   tab: 'ntab-d5' },
+  a1:    { group: 'angles', tab: 'ntab-a1' },
+  a2:    { group: 'angles', tab: 'ntab-a2' },
+  a3:    { group: 'angles', tab: 'ntab-a3' },
+  a4:    { group: 'angles', tab: 'ntab-a4' },
+  a5:    { group: 'angles', tab: 'ntab-a5' },
+  a6:    { group: 'angles', tab: 'ntab-a6' },
+  a7:    { group: 'angles', tab: 'ntab-a7' },
+  a8:    { group: 'angles', tab: 'ntab-a8' },
+  a9:    { group: 'angles', tab: 'ntab-a9' },
+};
+
+var activeGroup = 'days';
+
+function switchGroup(group) {
+  activeGroup = group;
+  document.getElementById('ngrp-days').classList.toggle('active', group === 'days');
+  document.getElementById('ngrp-angles').classList.toggle('active', group === 'angles');
+  document.getElementById('ntg-days').classList.toggle('visible', group === 'days');
+  document.getElementById('ntg-angles').classList.toggle('visible', group === 'angles');
+  /* clear tab highlights when just switching group */
+  clearTabHighlights();
+}
+
+function clearTabHighlights() {
+  document.querySelectorAll('.nav-tab').forEach(function(t) {
+    t.classList.remove('active', 'active-day', 'active-angle');
+  });
+}
+
+function goSection(id) {
+  /* show section */
+  document.querySelectorAll('.section').forEach(function(s) { s.classList.remove('active'); });
+  var target = document.getElementById('sec-' + id);
+  if (target) { target.classList.add('active'); }
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  var meta = sectionMeta[id];
+
+  /* home button highlight */
+  document.getElementById('nbtn-home').classList.toggle('active', id === 'home');
+
+  /* group button: switch to correct group if a section tab is clicked */
+  if (meta && meta.group) {
+    switchGroup(meta.group);
+  }
+
+  /* tab highlight */
+  clearTabHighlights();
+  if (meta && meta.tab) {
+    var tabEl = document.getElementById(meta.tab);
+    if (tabEl) {
+      var cls = meta.group === 'days' ? 'active-day' : 'active-angle';
+      tabEl.classList.add('active', cls);
+      /* scroll tab into view */
+      tabEl.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+  }
+}
+
+function toggleStep(id) {
+  var card = document.getElementById(id);
+  var isOpen = card.classList.contains('open');
+  var parent = card.closest('.steps');
+  parent.querySelectorAll('.step-card.open').forEach(function(c) {
+    if (c !== card) c.classList.remove('open');
+  });
+  card.classList.toggle('open', !isOpen);
+}
+
+/* ── progress tracking ── */
+var dayProgIds   = ['prog-d1','prog-d2','prog-d3','prog-d4','prog-d5'];
+var angleProgIds = ['prog-a1','prog-a2','prog-a3','prog-a4','prog-a5','prog-a6','prog-a7','prog-a8','prog-a9'];
+var dayTotals    = { 'prog-d1':6,'prog-d2':5,'prog-d3':5,'prog-d4':5,'prog-d5':6 };
+var angleTotals  = { 'prog-a1':6,'prog-a2':5,'prog-a3':5,'prog-a4':4,'prog-a5':4,'prog-a6':4,'prog-a7':4,'prog-a8':4,'prog-a9':4 };
+
+function getTotalDone(ids) {
+  return ids.reduce(function(s,id){ return s + (counts[id]||0); }, 0);
+}
+function getTotalMax(map) {
+  return Object.values(map).reduce(function(s,v){ return s+v; },0);
+}
+
+function updateGroupPills() {
+  var daysDone   = getTotalDone(dayProgIds);
+  var daysMax    = getTotalMax(dayTotals);
+  var anglesDone = getTotalDone(angleProgIds);
+  var anglesMax  = getTotalMax(angleTotals);
+
+  var dp = document.getElementById('gpill-days');
+  var ap = document.getElementById('gpill-angles');
+  if (dp) dp.textContent = daysDone + '/' + daysMax;
+  if (ap) ap.textContent = anglesDone + '/' + anglesMax;
+
+  /* turn pill green when complete */
+  if (dp) {
+    dp.style.background = daysDone === daysMax ? 'rgba(74,222,128,0.15)' : '';
+    dp.style.color = daysDone === daysMax ? 'var(--green)' : '';
+    dp.style.borderColor = daysDone === daysMax ? 'rgba(74,222,128,0.3)' : '';
+  }
+}
+
+function markDone(stepId, progId, lblId, total) {
+  var card = document.getElementById(stepId);
+  if (card.classList.contains('done')) return;
+  card.classList.add('done');
+  if (!counts[progId]) counts[progId] = 0;
+  counts[progId]++;
+  var pct = Math.round((counts[progId] / total) * 100);
+  var bar = document.getElementById(progId);
+  var lbl = document.getElementById(lblId);
+  if (bar) bar.style.width = pct + '%';
+  if (lbl) lbl.textContent = counts[progId] + ' of ' + total + ' done';
+  updateGroupPills();
+}
+</script>
+</body>
+</html>
